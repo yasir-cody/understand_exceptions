@@ -1,4 +1,4 @@
 # understand_exceptions
 
 
-Learning to understand 'exceptions (I/O)' - Input/Output.
+Learning to understand 'exceptions' (try/except).
